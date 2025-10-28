@@ -3,6 +3,7 @@
 <head>
    <title>.:Conversor de Moedas :.</title>
    <link rel="stylesheet" href="style.css">
+   <script src="script.js"></script>
 </head>
 
 <body>
@@ -12,9 +13,9 @@
     <h2>Cotação atual</h2>
     <h2> U$ 1,00 = R$ 5,403</h2>
 
-    <input type="number">
-    <button>Converter</button>
-    <h3>Valor Convertido R$ xxxx,xx</h3>
+    <input type="number" id="valorbr">
+    <button onclick="calcular()"> Converter</button>
+    <h3>Valor Convertido R$ <span id="valor">xxxx,xx</h3>
 
 </body>
 
